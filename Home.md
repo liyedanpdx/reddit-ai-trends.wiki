@@ -75,10 +75,16 @@ We welcome contributions from the community! See our [Contributing Guide](./cont
 - Enhanced multilingual support
 - Improved trend detection algorithms
 
+## 🚀 Future Roadmap
+
+- Personal Data Centers: Implementing personal data centers to facilitate more relevant data searches and customized insights
+- Sentiment Analysis: Adding sentiment analysis capabilities to gain deeper understanding of post trends and community reactions
+- LLM Fine-tuning: Exploring SFT (Supervised Fine-Tuning) or PPO (Proximal Policy Optimization) approaches to enhance retrieval quality and accuracy
+
 ## 📞 Contact
 
 For questions, suggestions, or feedback, please [open an issue](https://github.com/liyedandpx/reddit-ai-trends/issues) on our GitHub repository.
 
 ---
 
-*Last updated: March 17, 2025*
+*Last updated: March 20, 2025*
